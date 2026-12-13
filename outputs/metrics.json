@@ -1,0 +1,75 @@
+{
+  "injection_obvious": {
+    "roc_auc": 0.9349194834183674,
+    "pr_auc": 0.2941653565372528,
+    "recall_high": 0.5125,
+    "recall_medium_plus": 0.76625,
+    "precision_high": 0.26588845654993515,
+    "n_injected": 800
+  },
+  "injection_subtle": {
+    "roc_auc": 0.7436664540816327,
+    "pr_auc": 0.047915783713094864,
+    "recall_high": 0.1,
+    "recall_medium_plus": 0.25875,
+    "precision_high": 0.06734006734006734,
+    "n_injected": 800
+  },
+  "degradation": {
+    "episodes": 30,
+    "episode_len_records": 40,
+    "episode_span_h": 32.44555555555556,
+    "detection_rate": 1.0,
+    "median_lead_h": 16.725,
+    "p25_lead_h": 10.204166666666667,
+    "median_lead_high_h": 18.858333333333334,
+    "actionable_share": 1.0
+  },
+  "alert_burden": {
+    "high_share_test": 0.02855,
+    "medium_plus_share_test": 0.09815,
+    "high_per_machine_week": 6.149230769230769
+  },
+  "consistency": {
+    "auc_vs_low_efficiency": 0.5195817900059793,
+    "auc_vs_error_rate_top10": 0.6397224411111111,
+    "mean_score_by_efficiency": {
+      "High": 55.91,
+      "Low": 50.46,
+      "Medium": 47.64
+    }
+  },
+  "stability_spearman_if": {
+    "mean": 0.9579002328417686,
+    "min": 0.9577317087797034
+  },
+  "kpis": {
+    "mean_anomaly_score": 50.083962424999996,
+    "risk_distribution": {
+      "Low": 0.9007,
+      "Medium": 0.0698,
+      "High": 0.0294
+    },
+    "p1_machines_now": 5,
+    "escalating_machines": 3,
+    "cascade_runs": 120,
+    "fleet_cascade_buckets": 1,
+    "early_warning_lead_time_h_median": 16.725,
+    "downtime_prevention_index": 1.0,
+    "assumed_mitigation_rate": 0.7,
+    "avoided_breakdown_share": 0.7
+  },
+  "post_maintenance": {
+    "events": 9831,
+    "mean_score_delta": 0.024601459136927233,
+    "mean_err_delta": -0.015558670540063562,
+    "mean_pm_delta": 0.0010850548475586628
+  },
+  "thresholds": {
+    "medium": 84.13433333333333,
+    "high": 93.79833333333335
+  },
+  "train_cutoff": "2025-02-11 15:59:24",
+  "n_features": 21,
+  "n_rows": 100000
+}

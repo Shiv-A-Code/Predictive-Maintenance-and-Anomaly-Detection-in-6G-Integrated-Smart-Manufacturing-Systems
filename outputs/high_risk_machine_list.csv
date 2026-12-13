@@ -1,0 +1,51 @@
+machine,recent_score,peak_score,high_share,n_records,slope_per_day,slope_z,escalating,priority_index,rank,tier
+36,65.081,99.759,0.125,56,1.836,1.236,False,97.0,1,P1 - inspect within 4 h
+44,57.775,98.516,0.086,58,0.954,0.672,False,89.2,2,P1 - inspect within 4 h
+10,55.605,96.224,0.047,64,1.574,1.068,False,86.2,3,P1 - inspect within 4 h
+34,55.877,96.411,0.02,51,3.589,2.355,True,84.2,4,P1 - inspect within 4 h
+11,58.975,95.526,0.033,60,1.159,0.804,False,83.6,5,P1 - inspect within 4 h
+23,54.95,99.344,0.054,56,0.568,0.426,False,81.2,6,P2 - inspect within 24 h
+38,52.509,94.778,0.053,57,2.49,1.653,True,79.4,7,P2 - inspect within 24 h
+7,56.872,99.237,0.085,59,-0.763,-0.423,False,77.6,8,P2 - inspect within 24 h
+45,54.393,95.451,0.029,69,2.526,1.676,True,77.6,9,P2 - inspect within 24 h
+2,54.887,96.337,0.034,58,0.954,0.673,False,75.8,10,P2 - inspect within 24 h
+26,54.912,95.418,0.015,65,1.24,0.855,False,73.2,11,P2 - inspect within 24 h
+32,51.516,98.351,0.052,58,2.16,1.443,False,73.2,12,P2 - inspect within 24 h
+3,54.488,97.501,0.036,56,0.861,0.613,False,73.2,13,P2 - inspect within 24 h
+33,52.552,96.244,0.032,63,1.449,0.989,False,69.4,14,P2 - inspect within 24 h
+17,53.741,99.012,0.075,53,-0.505,-0.259,False,66.8,15,P2 - inspect within 24 h
+14,52.413,97.096,0.05,40,0.529,0.401,False,65.4,16,P3 - routine schedule
+13,51.396,99.448,0.052,58,0.861,0.613,False,64.4,17,P3 - routine schedule
+15,49.027,97.833,0.068,59,0.965,0.68,False,61.8,18,P3 - routine schedule
+42,50.222,96.751,0.034,59,2.147,1.434,False,61.8,19,P3 - routine schedule
+27,54.577,96.938,0.044,68,-1.474,-0.878,False,61.4,20,P3 - routine schedule
+29,53.594,97.428,0.033,60,-0.237,-0.088,False,60.0,21,P3 - routine schedule
+6,54.024,98.702,0.04,50,-1.421,-0.843,False,57.8,22,P3 - routine schedule
+50,50.498,98.027,0.017,58,1.29,0.887,False,57.4,23,P3 - routine schedule
+37,52.436,98.431,0.051,59,-1.225,-0.719,False,56.2,24,P3 - routine schedule
+28,53.839,96.887,0.036,55,-2.444,-1.497,False,52.2,25,P3 - routine schedule
+8,48.173,94.972,0.036,56,0.852,0.608,False,48.0,26,P3 - routine schedule
+47,51.565,99.364,0.048,62,-2.43,-1.488,False,47.2,27,P3 - routine schedule
+18,52.058,93.174,0.0,59,-0.793,-0.443,False,43.2,28,P3 - routine schedule
+24,48.555,90.706,0.0,44,0.958,0.675,False,42.2,29,P3 - routine schedule
+31,49.463,95.478,0.016,63,-0.357,-0.164,False,39.8,30,P3 - routine schedule
+49,48.877,95.481,0.019,54,-0.244,-0.092,False,39.4,31,P3 - routine schedule
+30,48.065,97.784,0.016,63,-0.131,-0.02,False,37.4,32,P3 - routine schedule
+1,51.282,96.723,0.021,48,-2.928,-1.806,False,36.0,33,P3 - routine schedule
+20,47.084,97.138,0.05,60,-1.397,-0.829,False,35.0,34,P3 - routine schedule
+21,49.53,91.622,0.0,51,-0.824,-0.463,False,34.6,35,P3 - routine schedule
+35,46.711,97.626,0.043,46,-0.26,-0.102,False,34.2,36,P3 - routine schedule
+19,46.776,98.207,0.033,61,-0.15,-0.032,False,33.6,37,P3 - routine schedule
+46,47.46,92.792,0.0,53,0.486,0.374,False,33.4,38,P3 - routine schedule
+40,50.447,95.345,0.015,67,-2.085,-1.268,False,32.8,39,P3 - routine schedule
+43,46.996,90.141,0.0,46,-0.225,-0.08,False,28.4,40,P3 - routine schedule
+4,46.821,88.426,0.0,55,0.062,0.103,False,28.2,41,P3 - routine schedule
+5,45.288,99.656,0.041,73,-0.851,-0.48,False,28.2,42,P3 - routine schedule
+41,44.322,94.778,0.016,62,0.107,0.132,False,28.2,43,P3 - routine schedule
+12,49.014,93.617,0.0,64,-1.842,-1.113,False,26.8,44,P3 - routine schedule
+9,47.516,92.11,0.0,69,-1.165,-0.68,False,24.8,45,P3 - routine schedule
+22,46.983,93.283,0.0,50,-0.955,-0.546,False,21.4,46,P3 - routine schedule
+25,39.06,96.186,0.02,51,-2.08,-1.264,False,13.4,47,P3 - routine schedule
+48,43.475,96.404,0.014,70,-1.933,-1.17,False,12.6,48,P3 - routine schedule
+39,46.349,90.889,0.0,48,-2.8,-1.724,False,10.2,49,P3 - routine schedule
+16,42.999,92.306,0.0,56,-3.076,-1.901,False,5.0,50,P3 - routine schedule
